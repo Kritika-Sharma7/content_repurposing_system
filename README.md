@@ -1,18 +1,16 @@
 # ContentForge - Multi-Agent Content Repurposing System
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10+-blue.svg" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/OpenAI-GPT--4o-green.svg" alt="OpenAI GPT-4o">
-  <img src="https://img.shields.io/badge/Pydantic-v2-orange.svg" alt="Pydantic v2">
-  <img src="https://img.shields.io/badge/FastAPI-Backend-teal.svg" alt="FastAPI">
-  <img src="https://img.shields.io/badge/React-Frontend-cyan.svg" alt="React">
-</p>
+<div align="center">
+  <img src="docs/contentforge-banner.svg" width="100%" alt="ContentForge — multi-agent content repurposing" />
+</div>
+
+`Python 3.10+` · `OpenAI GPT-4o` · `Pydantic v2` · `FastAPI` · `React`
 
 An intelligent multi-agent system that transforms long-form content into platform-optimized outputs for LinkedIn, Twitter/X, and newsletters. Built with explicit orchestration, type-safe data contracts, and iterative quality refinement.
 
 ## Overview
 
-ContentForge uses a production-grade multi-agent architecture to address the core challenge of content repurposing: maintaining quality and consistency across platforms while adapting to platform-specific constraints. The system employs specialized agents with clearly defined responsibilities, structured data schemas, and measurable quality improvements through iterative feedback loops.
+ContentForge uses a multi-agent architecture to address the core challenge of content repurposing: maintaining quality and consistency across platforms while adapting to platform-specific constraints. The system employs specialized agents with clearly defined responsibilities, structured data schemas, and quality refinement through iterative feedback loops.
 
 ### Key Features
 
@@ -27,9 +25,20 @@ ContentForge uses a production-grade multi-agent architecture to address the cor
 
 The system implements a disciplined pipeline with clear separation of concerns:
 
+```mermaid
+flowchart LR
+    A[Input content] --> B[Summarizer]
+    B --> C[Formatter]
+    C --> D[Reviewer]
+    D --> E[Refiner]
+    E --> D
+    D --> F[Final output]
+    F --> G[LinkedIn]
+    F --> H[Twitter / X]
+    F --> I[Newsletter]
 ```
-Input Content → Summarizer → Formatter → [Reviewer ↔ Refiner] → Final Output
-```
+
+The diagram represents the documented pipeline, including the review–refine feedback loop.
 
 ### Agent Roles
 
@@ -60,8 +69,8 @@ Input Content → Summarizer → Formatter → [Reviewer ↔ Refiner] → Final 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd multi-agent-content
+   git clone https://github.com/Kritika-Sharma7/content_repurposing_system.git
+   cd content_repurposing_system
    ```
 
 2. **Set up Python environment**
@@ -237,4 +246,4 @@ For questions, issues, or feedback:
 
 ---
 
-**Built with** ❤️ **using OpenAI GPT-4o, Python, FastAPI, and React**
+<div align="center"><sub>KS / DIGITAL LAB · DESIGNED TO LEARN. BUILT TO CREATE.</sub></div>
